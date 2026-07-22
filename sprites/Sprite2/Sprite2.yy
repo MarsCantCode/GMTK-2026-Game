@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"Sprite2",
   "bboxMode":0,
-  "bbox_bottom":43,
+  "bbox_bottom":44,
   "bbox_left":8,
   "bbox_right":52,
   "bbox_top":9,
