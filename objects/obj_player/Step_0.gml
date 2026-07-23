@@ -19,9 +19,7 @@ _h = clamp(_h, -1, 1);
 _v = clamp(_v, -1, 1);
 
 // --- Speed for the current tier ---
-var _spd = spd_foot;
-if (vehicle == 1) _spd = spd_scooter;
-if (vehicle == 2) _spd = spd_van;
+var _spd = spd_list[vehicle];
 
 // --- Move (diagonals normalised so they aren't faster) ---
 if (_h != 0 || _v != 0) {
@@ -29,15 +27,17 @@ if (_h != 0 || _v != 0) {
     x += lengthdir_x(_spd, _dir);
     y += lengthdir_y(_spd, _dir);
 
-    if (vehicle == 0) {
-        // Person: stay upright, just flip to face left/right
+    if (vehicle) {
+		// Vehicle sprites are drawn facing up, so rotate to the move direction
+        image_xscale = 1
+		// Flip upside down rotations
+		image_yscale = ((270 + _dir) % 360 <= 90)*-2 + 1;
+        image_angle  = _dir;
+	} else {
+		// Person: stay upright, just flip to face left/right
         image_angle = 0;
-        if (_h != 0) image_xscale = (_h > 0) ? 1 : -1;
-    } else {
-        // Vehicle sprites are drawn facing up, so rotate to the move direction
-        image_xscale = 1;
-        image_angle  = _dir - 90;
-    }
+        if (_h != 0) image_xscale = -_h;
+	}
 }
 
 // --- Swap to the sprite for this tier ---
