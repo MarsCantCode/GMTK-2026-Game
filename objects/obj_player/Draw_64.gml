@@ -16,11 +16,11 @@ draw_text(16, 36, "Vehicle: " + _names[vehicle]);
 // Upgrade hints
 draw_set_color(c_yellow);
 var _yy = 64;
-if (vehicle < 1) {
+if (!vehicle) {
     draw_text(16, _yy, "[1] Buy Scooter  $" + string(price_scooter));
     _yy += 20;
 }
-if (vehicle < 2) {
+if (vehicle != 2) {
     draw_text(16, _yy, "[2] Buy Van  $" + string(price_van));
     _yy += 20;
 }
@@ -29,3 +29,6 @@ draw_set_color(c_white);
 draw_text(16, _yy, "Move: Arrows / WASD");
 
 draw_set_color(c_white);
+
+// Debug movedir
+draw_text(1200, 16, $"{round(x)}, {round(y)}");

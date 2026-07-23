@@ -7,9 +7,11 @@ vehicle = 0;
 money = 500;
 
 // Top speed (pixels/step) per tier. Van is fastest, foot is slowest.
-spd_foot    = 2.0;
-spd_scooter = 4.5;
-spd_van     = 6.5;
+spd_list = [
+	2.0,
+	4.5,
+	6.5
+];
 
 // Sprite per tier (foot = person, scooter = car, van = delivery van)
 spr_by_tier = [spr_player_foot, spr_player_scooter, spr_player_van];
