@@ -1,8 +1,12 @@
 {
   "FolderOrderSettings":[],
   "ResourceOrderSettings":[
+    {"name":"obj_npc_customer","order":9,"path":"objects/obj_npc_customer/obj_npc_customer.yy",},
+    {"name":"obj_npc_spawn_control","order":8,"path":"objects/obj_npc_spawn_control/obj_npc_spawn_control.yy",},
+    {"name":"obj_npc_spawn_location","order":7,"path":"objects/obj_npc_spawn_location/obj_npc_spawn_location.yy",},
     {"name":"obj_player","order":1,"path":"objects/obj_player/obj_player.yy",},
     {"name":"rm_test","order":2,"path":"rooms/rm_test/rm_test.yy",},
+    {"name":"spr_customer_1_foot","order":10,"path":"sprites/spr_customer_1_foot/spr_customer_1_foot.yy",},
     {"name":"spr_player_foot","order":4,"path":"sprites/spr_player_foot/spr_player_foot.yy",},
     {"name":"spr_player_scooter","order":5,"path":"sprites/spr_player_scooter/spr_player_scooter.yy",},
     {"name":"spr_player_van","order":6,"path":"sprites/spr_player_van/spr_player_van.yy",},

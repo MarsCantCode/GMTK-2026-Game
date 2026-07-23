@@ -23,7 +23,7 @@
   ],
   "name":"spr_player_foot",
   "nineSlice":null,
-  "origin":9,
+  "origin":4,
   "parent":{
     "name":"GMTK-2026-Game",
     "path":"GMTK-2026-Game.yyp",
