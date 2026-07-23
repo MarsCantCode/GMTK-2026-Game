@@ -1,7 +1,15 @@
 {
   "FolderOrderSettings":[],
   "ResourceOrderSettings":[
+    {"name":"rm_test","order":2,"path":"rooms/rm_test/rm_test.yy",},
+    {"name":"Room1","order":1,"path":"rooms/Room1/Room1.yy",},
+    {"name":"spr_urban_tiles","order":3,"path":"sprites/spr_urban_tiles/spr_urban_tiles.yy",},
     {"name":"Sprite1","order":1,"path":"sprites/Sprite1/Sprite1.yy",},
     {"name":"Sprite2","order":2,"path":"sprites/Sprite2/Sprite2.yy",},
+    {"name":"ts_urban","order":4,"path":"tilesets/ts_urban/ts_urban.yy",},
+    {"name":"obj_player","order":1,"path":"objects/obj_player/obj_player.yy",},
+    {"name":"spr_player_foot","order":4,"path":"sprites/spr_player_foot/spr_player_foot.yy",},
+    {"name":"spr_player_scooter","order":5,"path":"sprites/spr_player_scooter/spr_player_scooter.yy",},
+    {"name":"spr_player_van","order":6,"path":"sprites/spr_player_van/spr_player_van.yy",},
   ],
 }

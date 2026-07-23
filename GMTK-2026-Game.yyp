@@ -19,14 +19,22 @@
   },
   "name":"GMTK-2026-Game",
   "resources":[
+    {"id":{"name":"rm_test","path":"rooms/rm_test/rm_test.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"spr_urban_tiles","path":"sprites/spr_urban_tiles/spr_urban_tiles.yy",},},
     {"id":{"name":"Sprite1","path":"sprites/Sprite1/Sprite1.yy",},},
     {"id":{"name":"Sprite2","path":"sprites/Sprite2/Sprite2.yy",},},
+    {"id":{"name":"ts_urban","path":"tilesets/ts_urban/ts_urban.yy",},},
+    {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
+    {"id":{"name":"spr_player_foot","path":"sprites/spr_player_foot/spr_player_foot.yy",},},
+    {"id":{"name":"spr_player_scooter","path":"sprites/spr_player_scooter/spr_player_scooter.yy",},},
+    {"id":{"name":"spr_player_van","path":"sprites/spr_player_van/spr_player_van.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"rm_test","path":"rooms/rm_test/rm_test.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
