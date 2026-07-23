@@ -8,7 +8,7 @@
     "TileSerialiseData":[],
   },
   "name":"ts_urban",
-  "out_columns":27,
+  "out_columns":22,
   "out_tilehborder":2,
   "out_tilevborder":2,
   "parent":{
