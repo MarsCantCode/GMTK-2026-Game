@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Local asset library / scratch (not part of the game project)
+put this in (dot)gitignore/
+
+# GameMaker local/cache
+*.resource_order.bak
+tmp/
+cache/
