@@ -1,1 +1,1 @@
-show_message("Coming Soon...")
+room_goto_next()

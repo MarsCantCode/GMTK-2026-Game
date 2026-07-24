@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"GMTK-2026-Game",
-    "path":"GMTK-2026-Game.yyp",
+    "name":"Simple Menu :)",
+    "path":"folders/Simple Menu :).yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

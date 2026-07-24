@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Settings_INIT",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Settings_INIT",
+  "parent":{
+    "name":"Settings",
+    "path":"folders/Settings.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

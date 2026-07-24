@@ -10,8 +10,8 @@
   "name":"SM_Quit_Button_OBJ",
   "overriddenProperties":[],
   "parent":{
-    "name":"GMTK-2026-Game",
-    "path":"GMTK-2026-Game.yyp",
+    "name":"Simple Menu :)",
+    "path":"folders/Simple Menu :).yy",
   },
   "parentObjectId":null,
   "persistent":false,
