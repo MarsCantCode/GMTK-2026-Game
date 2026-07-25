@@ -24,6 +24,20 @@ var _spd = spd_list[vehicle];
 // --- Move (diagonals normalised so they aren't faster) ---
 if (_h != 0 || _v != 0) {
     var _dir = point_direction(0, 0, _h, _v);
+	
+	if place_meeting(x + lengthdir_x(_spd, _dir), y + lengthdir_y(_spd, _dir), collision_map) {
+		exit
+	}
+	if (vehicle) {
+		if place_meeting(x + lengthdir_x(_spd, _dir), y + lengthdir_y(_spd, _dir), collision_map_stairs) {
+			exit
+		}
+	}
+	if (vehicle > 1) {
+		if !place_meeting(x + lengthdir_x(_spd, _dir), y + lengthdir_y(_spd, _dir), collision_map_road) {
+			exit
+		}
+	}
     x += lengthdir_x(_spd, _dir);
     y += lengthdir_y(_spd, _dir);
 

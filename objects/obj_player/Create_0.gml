@@ -23,3 +23,9 @@ price_van     = 300;
 sprite_index = spr_player_foot;
 image_speed  = 0;
 image_angle  = 0;
+
+
+
+collision_map = layer_tilemap_get_id("Tiles_Buildings");
+collision_map_stairs = layer_tilemap_get_id("Tiles_Stairs");
+collision_map_road= layer_tilemap_get_id("Tiles_Road");

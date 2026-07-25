@@ -1,0 +1,1 @@
+global.pizzas = instance_number(obj_npc_customer)
